@@ -29,7 +29,7 @@ And the minimum amount of stack space that is required to start a thread - [PTHR
 
 I measured three memory states:
 1. Before goroutines exist
-2. While all gooutines are spawned and blocked
+2. While all goroutines are spawned and blocked
 3. After goroutines are released
 
 
@@ -144,7 +144,9 @@ Minimum pthread stack (16 KiB) × 100000 = 1.53 GiB
 A goroutine stack is approximately 4092x smaller than a default pthread stack
 ```
 
-Go showed about 195.9 MiB of stack memory with 100,000 bloked goroutines. It is approximately 2.0 KiB per goroutine. Compared to 100,000 Linux pthreads would require about 781 GiB of virtual stack space at the common 8 MiB default. It is nearly 1.53 GiB at the 16 KiB minimum stack size.
+## Results 
+
+Go showed about 195.9 MiB of stack memory with 100,000 blocked goroutines. It is approximately 2.0 KiB per goroutine. Compared to 100,000 Linux pthreads would require about 781 GiB of virtual stack space at the common 8 MiB default. It is nearly 1.53 GiB at the 16 KiB minimum stack size.
 
 ---
 

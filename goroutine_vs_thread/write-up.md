@@ -4,7 +4,7 @@
 
 Usually, that's what we can find in most books and articles about goroutines. 
 
-Find the code in [...](.....)
+Find the code in [goroutine_vs_thread](https://github.com/iliamunaev/goroutine-internals/tree/main/goroutine_vs_thread)
 
 ## Goroutines and Threads Memory Consumption
 
@@ -144,7 +144,7 @@ Minimum pthread stack (16 KiB) × 100000 = 1.53 GiB
 A goroutine stack is approximately 4092x smaller than a default pthread stack
 ```
 
-Go showed about 195.9 MiB of stack memory with 100 000 bloked goroutines. It is approximately 2.0 KiB per goroutine. Compared to 100 000 Linux pthreads would require about 781 GiB of virtual stack space at the common 8 MiB default. It is nearly 1.53 GiB at the 16 KiB minimum stack size.
+Go showed about 195.9 MiB of stack memory with 100,000 bloked goroutines. It is approximately 2.0 KiB per goroutine. Compared to 100,000 Linux pthreads would require about 781 GiB of virtual stack space at the common 8 MiB default. It is nearly 1.53 GiB at the 16 KiB minimum stack size.
 
 ---
 

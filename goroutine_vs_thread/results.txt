@@ -1,0 +1,28 @@
+--- Goroutines memory usage ---
+Spawned:            100000
+Live goroutines:    100001
+Before:
+  Alloc:    0.17 MB
+  StackSys: 0.38 MB
+  HeapSys:  7.62 MB
+  Sys:      11.83 MB
+Blocked:
+  Alloc:    57.57 MB
+  StackSys: 195.88 MB
+  HeapSys:  72.09 MB
+  Sys:      275.45 MB
+After:
+  Alloc:    46.96 MB
+  StackSys: 2.22 MB
+  HeapSys:  265.78 MB
+  Sys:      275.45 MB
+
+Approx stack-related cost per goroutine: 2.00 KB
+Approx total runtime cost per goroutine (Sys delta): 2.70 KB
+
+--- Pthread equivalent ---
+Default pthread stack (8 MiB) × 100000 = 781 GiB
+Minimum pthread stack (16 KiB) × 100000 = 1.53 GiB
+
+--- Diff ---
+A goroutine stack is approximately 4092x smaller than a default pthread stack
